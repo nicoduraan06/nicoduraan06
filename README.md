@@ -21,24 +21,44 @@ Me titulé en DAW tras realizar mis prácticas en **Grupo Fidelis** (1.º y 2.º
 
 **Frontend**  
 ![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)
 ![TailwindCSS](https://img.shields.io/badge/TailwindCSS-38B2AC?logo=tailwind-css&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-000000?logo=threedotjs&logoColor=white)
 
 **Backend y bases de datos**  
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?logo=supabase&logoColor=white)
 
 **Herramientas**  
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?logo=vercel&logoColor=white)
 
 ---
 
 ## 📌 Proyectos destacados
 
-🔹 **[SFC Tracker](https://github.com/nicoduraan06/sfc-tracker)** · [Demo](https://sfc-tracker.vercel.app)  
-Dashboard visual centrado en el Sevilla FC: próximo partido, clasificación, plantilla y estadísticas, noticias y una porra con clasificación de usuarios. *TypeScript. En desarrollo activo.*
+### ⚽ [PÍSALO](https://github.com/nicoduraan06/sfc-tracker) · [Abrir la app](https://sfc-tracker.vercel.app)
+
+PWA para vivir el Sevilla FC con amigos: se instala en el móvil, sigue los partidos en directo y manda avisos de goles y alineaciones.
+
+<p>
+  <img src="https://raw.githubusercontent.com/nicoduraan06/sfc-tracker/main/docs/inicio.webp" width="180" alt="Inicio de PÍSALO">
+  <img src="https://raw.githubusercontent.com/nicoduraan06/sfc-tracker/main/docs/porra.webp" width="180" alt="Porra con cuotas">
+  <img src="https://raw.githubusercontent.com/nicoduraan06/sfc-tracker/main/docs/gachapon.webp" width="180" alt="Gachapón en 3D">
+</p>
+
+- **Porra con cuotas propias**, calculadas con un modelo de goles esperados y distribución de Poisson
+- **Ligas privadas** entre amigos, logros y una economía de premios resuelta en PostgreSQL
+- **Gachapón y cartas en 3D** con Three.js, adaptados también a móviles con poca memoria
+- **Datos automáticos** de varias fuentes con Python y GitHub Actions
+
+*Next.js, React, TypeScript, Three.js, Supabase, Python.*
+
+### Otros proyectos
 
 🔹 **[Circularizaciones Fidelis](https://github.com/nicoduraan06/circularizaciones-fidelis)**  
 Sistema de circularizaciones automáticas para auditoría, desarrollado durante mis prácticas: automatiza el envío masivo de correos y ahorra tiempo de gestión al equipo. Acceso protegido con contraseña. *Python.*
