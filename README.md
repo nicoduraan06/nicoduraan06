@@ -46,9 +46,9 @@ Me titulé en DAW tras realizar mis prácticas en **Grupo Fidelis** (1.º y 2.º
 PWA para vivir el Sevilla FC con amigos: se instala en el móvil, sigue los partidos en directo y manda avisos de goles y alineaciones.
 
 <p>
-  <img src="https://raw.githubusercontent.com/nicoduraan06/sfc-tracker/main/docs/inicio.webp" width="180" alt="Inicio de PÍSALO">
-  <img src="https://raw.githubusercontent.com/nicoduraan06/sfc-tracker/main/docs/porra.webp" width="180" alt="Porra con cuotas">
-  <img src="https://raw.githubusercontent.com/nicoduraan06/sfc-tracker/main/docs/gachapon.webp" width="180" alt="Gachapón en 3D">
+  <img src="https://raw.githubusercontent.com/nicoduraan06/sfc-tracker/main/docs/inicio.webp" width="31%" alt="Inicio de PÍSALO">
+  <img src="https://raw.githubusercontent.com/nicoduraan06/sfc-tracker/main/docs/porra.webp" width="31%" alt="Porra con cuotas">
+  <img src="https://raw.githubusercontent.com/nicoduraan06/sfc-tracker/main/docs/gachapon.webp" width="31%" alt="Gachapón en 3D">
 </p>
 
 - **Porra con cuotas propias**, calculadas con un modelo de goles esperados y distribución de Poisson
