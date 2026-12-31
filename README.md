@@ -3,7 +3,7 @@
 💻 Desarrollador de software · web y multiplataforma  
 📍 Sevilla, España  
 🎓 Titulado en Desarrollo de Aplicaciones Web (DAW) · Cursando 2.º de Desarrollo de Aplicaciones Multiplataforma (DAM)  
-🚀 Interesado en Ingeniería Informática e Inteligencia Artificial
+🚀 Mi objetivo: incorporarme a una buena empresa al terminar DAM y seguir formándome mientras trabajo
 
 Me titulé en DAW tras realizar mis prácticas en **Grupo Fidelis** (1.º y 2.º curso), donde desarrollé herramientas reales de automatización y apoyo a la auditoría. Ahora curso DAM y sigo construyendo proyectos propios para seguir aprendiendo.
 
@@ -15,6 +15,8 @@ Me titulé en DAW tras realizar mis prácticas en **Grupo Fidelis** (1.º y 2.º
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
@@ -30,6 +32,7 @@ Me titulé en DAW tras realizar mis prácticas en **Grupo Fidelis** (1.º y 2.º
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?logo=supabase&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-DD2C00?logo=firebase&logoColor=white)
 
 **Herramientas**  
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
@@ -89,4 +92,4 @@ Herramienta para extraer datos del modelo 190 (resumen anual de retenciones). *H
 
 📧 nicolasdu2006@gmail.com
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Nicol%C3%A1s%20Dur%C3%A1n-blue?logo=linkedin)](https://www.linkedin.com/in/nicol%C3%A1s-dur%C3%A1n-rodr%C3%ADguez-32104435a)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Nicol%C3%A1s%20Dur%C3%A1n-blue?logo=linkedin)](https://www.linkedin.com/in/nicolasduranrodriguez)
